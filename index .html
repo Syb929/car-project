@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blinker - Browse Cars</title>
+
+  <!-- Link your CSS file -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- HERO HEADER -->
+  <header class="hero">
+    <nav class="nav">
+      <div class="logo">
+        <span>●</span> blinker
+      </div>
+
+      <div class="nav-links">
+        <a href="#">Home</a>
+        <a href="#">Find your car</a>
+        <button class="btn-contact">CONTACT</button>
+      </div>
+    </nav>
+
+    <div class="hero-center">
+      <h1>Browse our cars</h1>
+
+      <div class="search-bar">
+        <input id="searchInput" type="text" placeholder="Search by Make, Model or Keyword" />
+        <button id="searchBtn">🔍</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN -->
+  <main class="container">
+
+    <div class="results-header">
+      <h2>Search results:</h2>
+
+      <div class="price-filter">
+        <div>
+          <label>Price range:</label>
+          <span id="priceText">$0 to $100,000</span>
+        </div>
+
+        <input id="priceRange" type="range" min="0" max="100000" value="100000" step="500" />
+      </div>
+    </div>
+
+    <div id="status" class="status">Loading cars...</div>
+
+    <div id="grid" class="grid"></div>
+
+  </main>
+
+  <!-- Link your JavaScript file -->
+  <script src="script.js"></script>
+
+</body>
+</html>
